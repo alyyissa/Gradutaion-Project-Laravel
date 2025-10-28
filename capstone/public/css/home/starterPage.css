@@ -1,0 +1,94 @@
+
+.starter-page{
+    height: auto;
+    width: 100%;
+    background: linear-gradient(-45deg, #f4d944 20%, #233062 60%, #010B13 99%);
+    display: flex;
+    align-items: center;
+    position: relative;
+    border-top: 1px solid white;
+    z-index: 1;
+    padding: 120px 0 70px 0;
+}
+.container-content{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.content1-text h1{
+    font-size: 2.8em;
+    font-weight: 600;
+    line-height: 56px;
+    color: white;
+    margin-bottom: 20px;
+    letter-spacing: -2;
+}
+.image-style{
+    position: relative;
+    margin-top: 50px;
+}
+img{
+    border: none;
+    outline: none;
+    max-width: 100%;
+    vertical-align: middle;
+}
+.content1-text p{
+    color: #ddd;
+    font-size: 1em;
+    margin-bottom: 30px;
+    line-height: 26px;
+    letter-spacing: -2;
+}
+
+.content1-text a{
+    background-color: #FFD400;
+    border: 0;
+    text-decoration: none;
+    color: white;
+    width: 20%;
+    text-align: center;
+    padding: 15px 40px;
+    box-shadow: 0px 15px 25px 0px rgba(0, 0, 0, 0.5);
+    border-radius: 2%;
+    font-weight: 600;
+}
+.btn1:hover{
+    box-shadow: none;
+    transition: 1s;
+}
+
+/* ................ animated logos ................ */
+.container2-img{
+    margin-top: 100px;
+    position: relative;
+}
+.animated-logo{
+    animation: upDown 1s ease-in-out 0s infinite alternate;
+    position: absolute;
+}
+@keyframes upDown{
+    0%{
+        transform: translateY(0px);
+    }
+    100%{
+        transform: translateY(-30px);
+    }
+}
+.logo1{
+    top: 7%;
+    left: 25%;
+}
+.logo2{
+    top: 0.9%;
+    right: 37.8%;
+}
+.logo3{
+    top: 43%;
+    left: 33.5%;
+}
+.logo4{
+    top: 43.5%;
+    right: 29.4%;
+}

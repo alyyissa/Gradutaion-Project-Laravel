@@ -1,0 +1,80 @@
+.logIn-page{
+    min-height: auto;
+    padding: 120px 0px 20px 0;
+    background-image: url("../img/homepage/satellite-map.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.logIn-content{
+    padding: 50px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 2%;
+    width: 70%;
+    justify-content: space-between;
+    background-color: #fff;
+    box-shadow: 1px 1px 1px 1px black;
+    margin-bottom: 40px;
+}
+.logIn-content-text h3{
+    font-size: 32px;
+    line-height: 42px;
+    color: #263b5e;
+    font-weight: 600;
+    letter-spacing: -1;
+}
+.logIn-content-text p a{
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 550;
+    color: #4f59f0;
+}
+.logIn-content-text p a:hover{
+    color: rgb(22, 22, 173);
+    transition: 1s;
+}
+.c1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.c1 input{
+    width: 100%;
+    padding: 12px 7px;
+    margin: 3px 0px;
+    border: 2px solid #eee;
+    transition: border-color 0.3s ease;
+    outline: none;
+}
+.c1 input:focus{
+    border: 2.5px solid #FFD400;
+}
+.c1 input::placeholder{
+    color: #dfdfdf;
+    font-weight: 600;
+}
+.c1 button{
+    width: 100%;
+    padding: 12px 0px;
+    margin: 10px 0px;
+    background-color: #FFD400;
+    color: #fff;
+    border: none;
+    font-weight: 600;
+    border-radius: 2%;
+    box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.5);
+}
+.c1 button:hover{
+    box-shadow: none;
+    transition: 1s;
+}

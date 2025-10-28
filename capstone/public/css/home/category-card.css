@@ -1,0 +1,135 @@
+
+.container6{
+    padding: 50px 0;
+}
+.container6-content-top{
+    text-align: center;
+    margin: 20px 0;
+}
+
+.sl-content{
+    margin: 0px 40px ;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+@media (max-width: 992px) {
+    .container3-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center; 
+        padding: 60px 0px;
+        justify-content: center;
+    }
+    .container3-content-btn{
+        margin-top: 20px;
+        display: flex;
+        padding: 0;
+        justify-content: center;
+        align-items: center;
+    }
+    .container4-content{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .container4-content-image{
+        width: 100%;
+        margin-right: 0;
+    }
+    .container4-content-text{
+        width: 100%;
+        margin-top: 30px;
+    }
+} 
+.image-card{
+    position: relative;
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    background-color: #fff;
+    padding: 3px;
+}
+.image-card .card-image{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #FFD400;
+}
+.card1{
+    width: 320px;
+    border-radius: 25px;
+    background-color: #fff;
+}
+.overlay{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: #FFD400;
+    left: 0;
+    top: 0;
+    border-radius: 25px 25px 0 25px;
+}
+.overlay::before,
+.overlay::after{
+    position: absolute;
+    content: '';
+    height: 40px;
+    width: 40px;
+    background-color: #FFD400;
+    right: 0;
+    bottom: -40px;
+}
+.overlay::after{
+    border-radius: 0 25px 0 0;
+    background-color: #fff;
+}
+.title1{
+    font-size: 18px;
+    font-weight: 500;
+    color: #333;
+}
+.priv-course{
+    font-size: 14px;
+}
+.image-content{
+    row-gap: 5px;
+    position: relative;
+    padding: 25px 0;
+}
+.image-content,
+.card-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 14px;
+}
+.card-button{
+    border: none;
+    font-size: 16px;
+    color: #fff;
+    padding: 8px 16px;
+    background-color: #FFD400;
+    border-radius: 6px;
+    margin: 14px;
+    cursor: pointer;
+}
+.card-button:hover{
+    background-color: #f8cf00;
+    transition: 0.5s;
+}
+.swiper-pagination.bullet{
+    background-color: #FFD400;
+    opacity: 1;
+}
+.s1{
+    margin-bottom: 30px;
+}
+/*.... double check why the color not chainging ...*/
+.swiper-pagination-bullet {
+    color: #ff6347;
+}
+.swiper-pagination-bullet-active{
+    background-color: black;
+}   
